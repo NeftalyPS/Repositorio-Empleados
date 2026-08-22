@@ -472,3 +472,11 @@ Views/              - Vistas Razor
 - ⚠️ Pruebas unitarias xUnit (requisito explícito)
 - ⚠️ Configuración CORS (requisito explícito)
 - ⚠️ README.md (requisito explícito)
+- ## Actualización del Desarrollador
+
+Se agregó esta sección como parte de la primera modificación realizada
+por el desarrollador en su rama de trabajo.
+
+Fecha de modificación: 22/08/2026
+Cambio #1: Actualización de documentación del proyecto
+
